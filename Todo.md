@@ -1,0 +1,9 @@
+- [ ] Setup build environment
+- [ ] Integrate Pixi
+- [ ] Design server side architecture
+- [ ] Design communication protocol
+- [ ] Do rough artwork
+- [ ] Create world generation algorithm
+- [ ] Build server side
+- [ ] Build UI
+- [ ] Build game
