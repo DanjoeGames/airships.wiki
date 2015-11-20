@@ -2,7 +2,7 @@
 ### Host - [Electron][4]
 * Can develop in browser too
 * Can run as desktop app
-* Can use do hot reload
+* Can do hot reload
 * Only have to support Chromium
 
 ### Engine - [PixiJS][1]
