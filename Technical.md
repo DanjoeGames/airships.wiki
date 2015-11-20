@@ -28,7 +28,8 @@
 * Controllable/injectable state is ace
 
 ## Build
-* [Webpack][6] - Modules / Reload ([Boilerplate][7]
+* [Webpack][6] - Modules / Reload ([Boilerplate][7])
+* [Babel][11] - ES6/JSX
 * [Gulp][8] - General task runner
 * [Nodemon][9] - Node server reload (dev)
 * [pm2][10] - Node server keep up (prod)
@@ -42,4 +43,5 @@
 [7]: https://github.com/chentsulin/electron-react-boilerplate
 [8]: https://gulpjs.com
 [9]: https://github.com/rem/nodemon
-[10]: pm2.keymetrics.io/
+[10]: http://pm2.keymetrics.io/
+[11]: http://babeljs.io
